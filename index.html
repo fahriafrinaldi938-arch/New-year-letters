@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HAPPY NEW YEARR!!</title>
+
+    <!--FONTS-->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=Dancing+Script:wght@400..700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=Dancing+Script:wght@400..700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="index.css" />
+  </head>
+  <body>
+    <!-- BAGIAN 1: AMPLOP SURAT UTAMA -->
+    <section class="bagian-layar">
+      <div class="wadah">
+        <div class="area-amplop" id="area-amplop-1">
+          <div class="sisi-foto sisi-kiri">
+            <div class="polaroid">
+              <img src="Gambar 2.jpeg" alt="" />
+            </div>
+            <div class="polaroid">
+              <img src="Gambar 1.jpeg" alt="" />
+            </div>
+          </div>
+
+          <div class="amplop" id="amplop-1">
+            <div class="surat" id="surat-1">
+              <button class="tutup-surat" data-target="1" title="Tutup Surat">
+                ✕
+              </button>
+
+              <section class="isi-bagian bagian-teks">
+                <h3>HAPPY NEW YEARR!!</h3>
+                <p>
+                  Hai Arin selamat tahun baru ya.Semoga tahun baru ini jadi
+                  tahun baru yang baik ya buat kita.
+                </p>
+                <p>
+                  Ga Kerasa udah 2 tahun gw kenal sama lu,tetap jadi pribadi
+                  yang ceria ya Arin.Bentar lagi kita lulus dan semoga lu bisa
+                  masuk ptn yang lo impikan yaa!! tetep semangat belajarnya
+                </p>
+              </section>
+
+              <section class="isi-bagian bagian-kedua">
+                <h3>Bagian Kedua</h3>
+                <p>
+                  Gw sebenernya pengen cerita cerita aja sih disini sambil inget
+                  kenangan-kenangan.
+                </p>
+                <p>
+                  kayak inget ga waktu lu nelpon gw pas kelas 10 pas ke WBM tapi
+                  yang ngangkat malah abang gw wkwkkw
+                </p>
+                <p>
+                  Muka muka di gambar pojok itu aslinya foto lu rin gw sendiri
+                  lupa kapan gw gambarnnya hehe.Maaf yaa kalo ga mirp.Oh sama
+                  lagu ini kalo lu inget kita pernah nyanyiin bareng di rumah
+                  bng Gilang wahh momen seru banget kalo pas main ya beda sama
+                  latian wkwkkw
+                </p>
+                <p>sorry ya kalo aga creepy gimana gitu hehe</p>
+                <p>
+                  Udah sampe penghujung surat nihh.Sebenernya mungkin lu tau
+                  inti dari surat ini kita sebentar lagi lulus bocah escap yang
+                  kenal sama lu juga dah pada ngeceng cengin gw wkwk.Gw juga
+                  gamau ngelewatin lu begitu aja jadi.. dibawah ada surat lagi
+                  jangan lupa dibuka yah!
+                </p>
+              </section>
+            </div>
+
+            <div class="kantong"></div>
+            <div class="tutup"></div>
+          </div>
+
+          <div class="sisi-foto sisi-kanan">
+            <!-- Polaroid kanan atas dihapus, sisa 1 di pojok kanan bawah -->
+            <div class="polaroid">
+              <img src="Gambar 3.jpeg" alt="" />
+            </div>
+          </div>
+        </div>
+
+        <p class="petunjuk">
+          Klik amplopnya!! (Kalau udah selesai baca, scroll ke bawah 👇)
+        </p>
+      </div>
+    </section>
+
+    <!-- BAGIAN 2: AMPLOP KEDUA (CONFESS YES / NO) -->
+    <section class="bagian-layar">
+      <div class="wadah">
+        <div class="area-amplop" id="area-amplop-2">
+          <div class="amplop amplop-kedua" id="amplop-2">
+            <div class="surat" id="surat-2">
+              <button class="tutup-surat" data-target="2" title="Tutup Surat">
+                ✕
+              </button>
+
+              <section class="isi-bagian bagian-teks">
+                <h3>Satu Hal Terakhir...</h3>
+                <p class="tanya-confess">
+                  Setelah baca semua tulisan tadi, aku cuma mau nanya satu hal
+                  ke kamu...
+                </p>
+                <p
+                  class="tanya-confess"
+                  style="font-weight: bold; color: #c9184a"
+                >
+                  Jadi, mau lu nggak Rin?
+                </p>
+              </section>
+
+              <section class="isi-bagian bagian-confess">
+                <div class="wadah-tombol">
+                  <button
+                    type="button"
+                    id="btn-yes"
+                    class="btn-pilihan btn-yes"
+                  >
+                    Yes! 💖
+                  </button>
+                  <button type="button" id="btn-no" class="btn-pilihan btn-no">
+                    No 😢
+                  </button>
+                </div>
+
+                <form id="form-jawaban" class="form-jawaban">
+                  <p id="teks-respon" class="teks-respon"></p>
+                  <textarea
+                    id="pesan-balasan"
+                    rows="3"
+                    placeholder="Tulis pesan balasan kamu di sini..."
+                    required
+                  ></textarea>
+                  <button type="submit" id="btn-kirim" class="btn-kirim">
+                    Kirim ke WhatsApp 💬
+                  </button>
+                </form>
+              </section>
+            </div>
+
+            <div class="kantong"></div>
+            <div class="tutup"></div>
+          </div>
+        </div>
+
+        <p class="petunjuk">Ada 1 amplop terakhir di sini, buka ya! 💌</p>
+      </div>
+    </section>
+
+    <button id="tombol-musik" class="tombol-musik" title="Putar / Jeda Musik">
+      🎵
+    </button>
+
+    <audio id="musik" loop>
+      <source src="Cinta dan Rahasia.mp3" type="audio/mpeg" />
+    </audio>
+
+    <script src="index.js"></script>
+  </body>
+</html>
